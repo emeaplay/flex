@@ -197,6 +197,8 @@ http://45.5.118.152:8000/play/a01v/index.m3u8
 http://45.5.118.152:8000/play/a08p/index.m3u8
 #EXTINF:-1 group-title="VARIADOS",Univision 24/7
 https://linear-254.frequency.stream/mt/studio/254/hls/master/playlist.m3u8
+#EXTINF:-1 group-title="VARIADOS",Univision
+http://181.65.207.51:8000/play/a053
 #EXTINF:-1 group-title="VARIADOS",Vision TV CINE
 https://cdn.streamhispanatv.net:3531/live/tvsretrogtlive.m3u8
 #EXTINF:-1 group-title="NACIONALES",Asiri TV
