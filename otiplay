@@ -137,6 +137,8 @@ http://45.5.118.152:8000/play/a01w/index.m3u8
 http://45.5.118.152:8000/play/a02m/index.m3u8
 #EXTINF:-1 group-title="DEPORTE",Discovery Turbo
 http://38.187.2.124:8000/play/a03q/index.m3u8
+#EXTINF:-1 group-title="DEPORTE",ESPN 1 LA *
+http://181.224.255.210:8001/play/a0sa/index.m3u8
 #EXTINF:-1 group-title="DEPORTE",ESPN 2 US
 http://45.5.116.228:8000/play/a05g/index.m3u8
 #EXTINF:-1 group-title="DEPORTE",ESPN 3 US
@@ -311,6 +313,8 @@ https://unlimited1-us.dps.live/nettv/nettv.smil/playlist.m3u8
 https://live-01-01-tn.vodgc.net/TN_DAI_Beta/index.m3u8
 #EXTINF:-1 group-title="LATINOS",TELEFE INTER
 http://200.115.120.1:8000/play/ca016/index.m3u8
+#EXTINF:-1 group-title="LATINOS",TELEFE
+http://181.224.255.210:8001/play/a0q5/index.m3u8
 #EXTINF:-1 group-title="LATINOS",Teleamazonas *
 http://181.78.211.244:8000/play/a0ay/index.m3u8
 #EXTINF:-1 group-title="LATINOS",RTS *
