@@ -139,7 +139,16 @@ http://45.5.118.152:8000/play/a02m/index.m3u8
 http://38.187.2.124:8000/play/a03q/index.m3u8
 #EXTINF:-1 group-title="DEPORTE",ESPN 1 LA *
 http://181.224.255.210:8001/play/a0sa/index.m3u8
-#EXTINF:-1 group-title="DEPORTE",ESPN 2 US
+#EXTINF:-1 group-title="DEPORTE",ESPN 2 LA *
+http://200.37.201.35:8000/play/a0c0/index.m3u8
+
+
+
+
+
+
+
+#EXTINF:-1 group-title="DEPORTE",ESPN 2 LA *
 http://45.5.116.228:8000/play/a05g/index.m3u8
 #EXTINF:-1 group-title="DEPORTE",ESPN 3 US
 http://45.5.116.228:8000/play/a05h/index.m3u8
